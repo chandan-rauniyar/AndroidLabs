@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkandroid_labs=globalThis.webpackChunkandroid_labs||[]).push([[1903],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/AndroidLabs/blog","blogTitle":"Blog","authorsListPath":"/AndroidLabs/blog/authors"}')}}]);

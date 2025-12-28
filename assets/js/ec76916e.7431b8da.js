@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkandroid_labs=globalThis.webpackChunkandroid_labs||[]).push([[9249],{4967(a){a.exports=JSON.parse('{"metadata":{"permalink":"/AndroidLabs/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
